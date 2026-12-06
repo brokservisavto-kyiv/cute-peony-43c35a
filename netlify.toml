@@ -19,8 +19,56 @@
   force = true
 
 [[redirects]]
-  from = "/*.html"
-  to = "/:splat"
+  from = "/dogovir-na-motocykl.html"
+  to = "/dogovir-na-motocykl"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/otsinka-avto.html"
+  to = "/otsinka-avto"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pereoformlennia-avto.html"
+  to = "/pereoformlennia-avto"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/podatky-pry-prodazhu-avto.html"
+  to = "/podatky-pry-prodazhu-avto"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sc-mvs-kyiv.html"
+  to = "/sc-mvs-kyiv"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tsina-dogovoru.html"
+  to = "/tsina-dogovoru"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/vantazhne-avto.html"
+  to = "/vantazhne-avto"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/yurydychni-osoby.html"
+  to = "/yurydychni-osoby"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/zrazok-dogovoru.html"
+  to = "/zrazok-dogovoru"
   status = 301
   force = true
 
