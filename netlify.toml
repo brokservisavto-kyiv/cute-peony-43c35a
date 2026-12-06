@@ -19,6 +19,24 @@
   force = true
 
 [[redirects]]
+  from = "/osago.html"
+  to = "/osago"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/osago-pry-prodazhu-avto.html"
+  to = "/osago-pry-prodazhu-avto"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/perevirka-avto-pered-kupivleyu.html"
+  to = "/perevirka-avto-pered-kupivleyu"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/dogovir-na-motocykl.html"
   to = "/dogovir-na-motocykl"
   status = 301
